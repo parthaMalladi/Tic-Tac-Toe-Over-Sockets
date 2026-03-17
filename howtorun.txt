@@ -1,0 +1,11 @@
+Run the server by typing:
+    ./server_init.sh
+
+In another console type the command based on where you are running the program:
+    ./game Client localhost 8082
+
+    or
+
+    ./game Client csslab<#> 8082
+
+Keep repeating the 2nd step for as many clients, upto 5
